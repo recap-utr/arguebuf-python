@@ -9,7 +9,7 @@ workflows:
         - 'actions/upload-artifact@v7'
         - 'astral-sh/attest-action@v0.0.7'
         - 'astral-sh/setup-uv@v10.4.0'
-        - 'cachix/cachix-action@v17'
+        - 'cachix/cachix-action@v18'
         - 'cihelper/action-semanticrelease-uv@v1'
         - 'determinatesystems/nix-installer-action@v23'
         - 'docker/setup-qemu-action@v4'
@@ -56,9 +56,9 @@ dependencies:
         commit: 'sha1-caf0cab7a618c569241d31dcd442f54681755d39'
         owner_id: 115962839
         repo_id: 846733598
-    'cachix/cachix-action@v17':
-        ref: 'v17'
-        commit: 'sha1-38b082610b782e7e93e209c35fd730d399dee866'
+    'cachix/cachix-action@v18':
+        ref: 'v18'
+        commit: 'sha1-982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d'
         owner_id: 36824654
         repo_id: 211717886
     'cihelper/action-semanticrelease-uv@v1':
